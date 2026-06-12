@@ -365,9 +365,8 @@
 const teams = [
   "Tin y Rente",
   "Chu y Mermelada",
-  "Coti y Guille",
   "Celia y Arit",
-  "Pol y Diegoc",
+  "Pol, Diego y Guille",
   "Rito y Gonchiponchi",
   "Nat y Hugo",
   "Maca y David"
@@ -387,7 +386,7 @@ let myTeam = null, otherTeams = [], activeTeam = "", scores = {};
 
 // Team grid
 const grid = document.getElementById("teamGrid");
-const teamEmojis = ["🧑‍🍳","👨‍🍳","🍴","🥄","🧆","🫙","🍻","🌿"];
+const teamEmojis = ["🧑‍🍳","👨‍🍳","🥄","🧆","🫙","🍻","🌿"];
 teams.forEach((t, i) => {
   const div = document.createElement("div");
   div.className = "team-option";
